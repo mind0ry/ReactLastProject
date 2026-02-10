@@ -1,25 +1,21 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import Header from "./components/layout/Header";
+import Footer from "./components/layout/Footer";
+import Home from "./components/layout/Home";
+import {BrowserRouter as Router, Routes, Route} from "react-router";
+import JejuAttractionList from "./components/jeju/JejuAttractionList";
+import JejuAttractionDetail from "./components/jeju/JejuAttractionDetail";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+        <Header/>
+        <Routes>
+            <Route path="/" element={<Home/>}/>
+            <Route path="/jeju/attraction" element={<JejuAttractionList/>}/>
+            <Route path="/jeju/detail/:contentid" element={<JejuAttractionDetail/>}/>
+        </Routes>
+        <Footer/>
+    </Router>
   );
 }
 
