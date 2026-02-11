@@ -53,7 +53,7 @@ const AllMap = ({address,name}:MapProps) => {
     }, [address])
 
     return (
-        <div id="map" style={{"width":"100%","height":"350px"}}></div>
+        <div id="map" style={{"width":"100%","height":"600px"}}></div>
     )
 }
 export default AllMap

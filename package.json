@@ -3,33 +3,34 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
+    "@tanstack/react-query": "^5.90.20",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^13.5.0",
+    "@types/cors": "^2.8.19",
     "@types/jest": "^27.5.2",
-    "@types/node": "^16.18.126",
+    "@types/oracledb": "^6.10.1",
     "@types/react": "^19.2.13",
     "@types/react-dom": "^19.2.3",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "react-scripts": "5.0.1",
-    "typescript": "^4.9.5",
-    "web-vitals": "^2.1.4",
     "axios": "^1.13.5",
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "oracledb": "^6.10.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
     "react-router": "^7.13.0",
     "react-router-dom": "^7.13.0",
-    "@tanstack/react-query": "^5.90.20",
-    "request": "^2.88.2"
+    "react-scripts": "5.0.1",
+    "request": "^2.88.2",
+    "web-vitals": "^2.1.4"
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "dev": "nodemon --watch *.ts --exec ts-node board-server.ts"
   },
   "eslintConfig": {
     "extends": [
@@ -48,5 +49,13 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.3",
+    "no": "^0.0.1",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5"
   }
 }

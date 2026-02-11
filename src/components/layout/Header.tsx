@@ -209,7 +209,7 @@ function Header() {
                                             <a className="nav-link" href="archive.html">동영상검색</a>
                                         </li>
                                         <li className="nav-item">
-                                            <a className="nav-link" href="#">커뮤니티</a>
+                                            <Link to={"/board/list"} className="nav-link">커뮤니티</Link>
                                         </li>
                                     </ul>
                                 </div>
